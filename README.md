@@ -2,6 +2,7 @@
 SVM-based breast cancer classification using sklearn. Includes feature scaling, linear &amp; RBF kernels, hyperparameter tuning via GridSearchCV, ROC-AUC evaluation, confusion matrix, and saved trained model pipeline.
 
 🧠 SVM – Breast Cancer Classification
+
 📌 Overview
 
 This project implements a Support Vector Machine (SVM) classifier to predict whether a breast tumor is malignant or benign using the Sklearn Breast Cancer dataset.
